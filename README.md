@@ -110,6 +110,7 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [Pikapika260214/rw-consulting-ppt](https://github.com/Pikapika260214/rw-consulting-ppt) | Codex skills：把粗糙的咨询材料做成 PNG 幻灯片和纯图片 PPTX，并用另一个 skill 逐页转成含原生文本、形状和裁图的 PPTX。 | Image-first, 图片式, 转换 | 部分可编辑 | Skill | 576 |
 | [irenerachel/visual-style-ppt-skill](https://github.com/irenerachel/visual-style-ppt-skill) | 视觉风格 skill，逐页生成幻灯片图片并打包为仅含图片的 PPTX；仓库未声明许可证。 | Image-first, 图片式 | 图片式 | Skill | 402 |
 | [Ronnie2025/codex-ppt-skill](https://github.com/Ronnie2025/codex-ppt-skill) | 与 ningzimu/codex-ppt-skill 不同仓库的 Codex skill，面向中文商业汇报生成整页图片，并可把页面拆成可编辑 PPTX 元素或 SVG。 | Image-first, 图片式, 转换 | 图片式 | Skill | 225 |
+| [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide) | 面向 Agent 的 skill：先生成整套设计稿图片，再对照设计稿还原为可编辑 HTML，并可按需导出原生 PPTX，同时支持 3:4 小红书图文和 DeepSeek Harness 插件。 | Image-first, 图片式, 转换 | 部分可编辑 | Skill | 116 |
 | [grapeot/nbp_slides](https://github.com/grapeot/nbp_slides) | 基于叙事方法论和模板的 AI 幻灯片生成器，支持生成演示 deck。 | Image-first, 图片式, HTML-first, PPTX | 图片式 | 否 | 91 |
 | [stevenjinlong/awesome-ppt-skills](https://github.com/stevenjinlong/awesome-ppt-skills) | Codex PPT skills，使用 gpt-image-2 生成图片式 PPT，并支持可编辑化交接。 | Image-first, 图片式 | 部分可编辑 | Skill | 75 |
 | [snowmanzhuang/yixueAIganhuo-PPT](https://github.com/snowmanzhuang/yixueAIganhuo-PPT) | 基于 gpt-image-2 和 PaddleOCR 的医学学术 PPT 工作流，可从论文、PDF、图表、截图和整理材料生成幻灯片，并重建为可编辑 PPTX。 | Image-first, 图片式, Academic, 转换, PDF | 部分可编辑 | Skill | 200 |
