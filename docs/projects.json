@@ -1116,6 +1116,24 @@
     "skill": "Skill"
   },
   {
+    "name": "oil-oil/oil-slide",
+    "url": "https://github.com/oil-oil/oil-slide",
+    "repo": "oil-oil/oil-slide",
+    "category": "Image-First Presentation Workflows",
+    "categoryZh": "图片生成式 PPT 方案",
+    "type": "Skill",
+    "output": "Images/HTML/PPTX",
+    "description": "Agent skill that generates whole-deck design images first, rebuilds each slide as editable HTML checked against those images, and can export native PPTX, including 3:4 Xiaohongshu carousels and a DeepSeek Harness plugin.",
+    "descriptionZh": "面向 Agent 的 skill：先生成整套设计稿图片，再对照设计稿还原为可编辑 HTML，并可按需导出原生 PPTX，同时支持 3:4 小红书图文和 DeepSeek Harness 插件。",
+    "tags": [
+      "Image-first",
+      "Image-based",
+      "Conversion"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
     "name": "grapeot/nbp_slides",
     "url": "https://github.com/grapeot/nbp_slides",
     "repo": "grapeot/nbp_slides",
