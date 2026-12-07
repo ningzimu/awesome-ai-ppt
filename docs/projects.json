@@ -727,6 +727,24 @@
     "skill": "No"
   },
   {
+    "name": "fatdog-pro/image-ppt",
+    "url": "https://github.com/fatdog-pro/image-ppt",
+    "repo": "fatdog-pro/image-ppt",
+    "category": "PPTX Libraries and Automation Infrastructure",
+    "categoryZh": "PPTX 库与自动化基础设施",
+    "type": "Skill",
+    "output": "PPTX/SVG/AI",
+    "description": "Skill shipped as README.md and image-ppt.zip that redraws an uploaded scientific diagram as native editable objects in PowerPoint, WPS, or Illustrator. The repository root has no license file; the zip contains an MIT license.",
+    "descriptionZh": "以 README.md 和 image-ppt.zip 分发的 skill，把上传的科研示意图重绘为 PowerPoint、WPS 或 Illustrator 中的原生可编辑对象。仓库根目录没有许可证文件；压缩包内含 MIT 许可证。",
+    "tags": [
+      "Conversion",
+      "Image-based",
+      "Automation"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
+  },
+  {
     "name": "singerla/pptx-automizer",
     "url": "https://github.com/singerla/pptx-automizer",
     "repo": "singerla/pptx-automizer",
@@ -930,6 +948,24 @@
     "skill": "Skill"
   },
   {
+    "name": "forguse/ref-to-pptx-skill",
+    "url": "https://github.com/forguse/ref-to-pptx-skill",
+    "repo": "forguse/ref-to-pptx-skill",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/PPTX",
+    "description": "Agent skill that lays out a reference deck plus source content as an HTML/SVG preview, then exports an editable PPTX through PPT Master 6.9.0 or later; licensed under MIT.",
+    "descriptionZh": "Agent skill：把参考稿和内容材料排成 HTML/SVG 预览，再通过 PPT Master 6.9.0 及以上导出可编辑 PPTX；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "PPTX-native",
+      "Conversion"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
+  },
+  {
     "name": "minorun365/minorun-marp-skill",
     "url": "https://github.com/minorun365/minorun-marp-skill",
     "repo": "minorun365/minorun-marp-skill",
@@ -1025,6 +1061,23 @@
     "skill": "Skill"
   },
   {
+    "name": "frederick-kk/ppt-rebuilder-king",
+    "url": "https://github.com/frederick-kk/ppt-rebuilder-king",
+    "repo": "frederick-kk/ppt-rebuilder-king",
+    "category": "PPTX Libraries and Automation Infrastructure",
+    "categoryZh": "PPTX 库与自动化基础设施",
+    "type": "Converter",
+    "output": "PPTX",
+    "description": "ChatGPT project package that rebuilds a single-page screenshot into an editable PPTX, using native objects for body text and basic shapes and cropped images for complex word art and icons; first-party code is MIT.",
+    "descriptionZh": "以 ChatGPT 项目包分发，把单页截图重建为可编辑 PPTX：正文和基础图形使用原生对象，复杂艺术字和图标裁成图片；第一方代码采用 MIT。",
+    "tags": [
+      "Conversion",
+      "Image-based"
+    ],
+    "editable": "Partially editable",
+    "skill": "No"
+  },
+  {
     "name": "SlideSpeak/slidespeak-backend",
     "url": "https://github.com/SlideSpeak/slidespeak-backend",
     "repo": "SlideSpeak/slidespeak-backend",
@@ -1043,6 +1096,23 @@
     ],
     "editable": "Unknown",
     "skill": "No"
+  },
+  {
+    "name": "dminghao12-dotcom/bluewhite-ppt-skills",
+    "url": "https://github.com/dminghao12-dotcom/bluewhite-ppt-skills",
+    "repo": "dminghao12-dotcom/bluewhite-ppt-skills",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill Bundle",
+    "output": "PPTX",
+    "description": "Four blue-white skills for journal-club paper reviews, academic defenses, innovation-project defenses, and work reports. PptxGenJS, python-pptx, and Office XML write native editable PPTX; licensed under MIT.",
+    "descriptionZh": "四套蓝白风格 skill，分别用于组会文献精读、学术答辩、创新项目答辩和工作汇报。PptxGenJS、python-pptx 和 Office XML 生成原生可编辑 PPTX；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Template"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
   },
   {
     "name": "Noi1r/powerpoint-skill",
@@ -1171,6 +1241,23 @@
     "skill": "Skill"
   },
   {
+    "name": "123zhaozheng/SlideForge",
+    "url": "https://github.com/123zhaozheng/SlideForge",
+    "repo": "123zhaozheng/SlideForge",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Agent skill that generates icons and illustrations with an image model, extracts them as transparent assets, and composes those assets with native OOXML vector shapes and text into an editable PPTX; licensed under MIT.",
+    "descriptionZh": "Agent skill：用图像模型分批生成图标和插图，切成透明素材后，与原生 OOXML 矢量形状和文字组合成可编辑 PPTX；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Image-based"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
     "name": "tristan-mcinnis/pptx-from-layouts-skill",
     "url": "https://github.com/tristan-mcinnis/pptx-from-layouts-skill",
     "repo": "tristan-mcinnis/pptx-from-layouts-skill",
@@ -1223,6 +1310,24 @@
     ],
     "editable": "Editable",
     "skill": "MCP"
+  },
+  {
+    "name": "Krocean/PPHTML-BD",
+    "url": "https://github.com/Krocean/PPHTML-BD",
+    "repo": "Krocean/PPHTML-BD",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Plugin",
+    "output": "PPTM/PPTX/HTML",
+    "description": "Claude Code plugin that embeds live web pages in a PowerPoint slide show as a .pptm, and can redraw the same page as a macro-free editable .pptx; licensed under MIT.",
+    "descriptionZh": "Claude Code 插件，把可交互网页嵌入 PowerPoint 放映并输出 .pptm，也可把同一页面重绘为不含宏的可编辑 .pptx；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Plugin",
+      "Conversion"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
   },
   {
     "name": "codesstar/next-slide",
