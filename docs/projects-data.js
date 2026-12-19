@@ -384,6 +384,24 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "No"
   },
   {
+    "name": "brianlee0113/hire-your-mck",
+    "url": "https://github.com/brianlee0113/hire-your-mck",
+    "repo": "brianlee0113/hire-your-mck",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX/XLSX",
+    "description": "Claude, Codex, and Cursor skill that turns a brief into a JSON storyline, then renders native editable PowerPoint charts and text with python-pptx plus a per-slide Excel source workbook; licensed under MIT.",
+    "descriptionZh": "面向 Claude、Codex 和 Cursor 的 skill，把简报写成 JSON 故事线，再用 python-pptx 生成原生可编辑的 PowerPoint 图表与文本，并附带按页记录来源的 Excel 工作簿；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Template",
+      "QA"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
+  },
+  {
     "name": "SmartSchoolAI/ai-to-pptx",
     "url": "https://github.com/SmartSchoolAI/ai-to-pptx",
     "repo": "SmartSchoolAI/ai-to-pptx",
@@ -1003,6 +1021,25 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "mujingquan835/Dawang-ppt",
+    "url": "https://github.com/mujingquan835/Dawang-ppt",
+    "repo": "mujingquan835/Dawang-ppt",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/PPTX/PDF/PNG",
+    "description": "Chinese presentation layout skill that turns documents, spreadsheets, and photos into a single-file offline editable HTML workbench, with optional native PPTX export through PptxGenJS; licensed under AGPL-3.0.",
+    "descriptionZh": "中文演示组版 skill，把文档、表格和照片生成单文件离线可编辑 HTML 工作台，并可按需用 PptxGenJS 导出原生 PPTX；采用 AGPL-3.0。",
+    "tags": [
+      "HTML-first",
+      "Editor",
+      "Conversion",
+      "PPTX-native"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
+  },
+  {
     "name": "code-on-sunday/slide-deck-generator",
     "url": "https://github.com/code-on-sunday/slide-deck-generator",
     "repo": "code-on-sunday/slide-deck-generator",
@@ -1241,6 +1278,42 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "siril9/presentation-skill",
+    "url": "https://github.com/siril9/presentation-skill",
+    "repo": "siril9/presentation-skill",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Coding-agent skill and Codex plugin that rebuilds outline.json into a native editable PowerPoint deck with PptxGenJS, then runs layout and visual QA; licensed under MIT.",
+    "descriptionZh": "面向 coding agent 的 PPT skill 和 Codex plugin，把 outline.json 用 PptxGenJS 建成原生可编辑 PowerPoint，并执行版式与视觉自检；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Template",
+      "QA"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "li-2132/zhuzhu-ppt-skill",
+    "url": "https://github.com/li-2132/zhuzhu-ppt-skill",
+    "repo": "li-2132/zhuzhu-ppt-skill",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Academic group-meeting skill for Claude Code and Codex that builds white-background native PowerPoint decks with python-pptx, speaker notes, cropped paper figures, and preview checks; licensed under MIT.",
+    "descriptionZh": "面向 Claude Code 和 Codex 的学术组会 skill，用 python-pptx 生成白底原生 PowerPoint，支持演讲备注、论文裁图和预览检查；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Academic",
+      "QA"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
     "name": "123zhaozheng/SlideForge",
     "url": "https://github.com/123zhaozheng/SlideForge",
     "repo": "123zhaozheng/SlideForge",
@@ -1325,6 +1398,79 @@ window.AWESOME_AI_PPT_PROJECTS = [
       "HTML-first",
       "Plugin",
       "Conversion"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "romanticamaj/cinematic-deck",
+    "url": "https://github.com/romanticamaj/cinematic-deck",
+    "repo": "romanticamaj/cinematic-deck",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Claude Code and Codex skill plus engine that turns an outline into a single-file offline HTML presentation with real-time Three.js 3D scenes; licensed under MIT.",
+    "descriptionZh": "Claude Code 与 Codex 的 skill 和引擎，把大纲做成带 Three.js 实时 3D 场景的单文件离线 HTML 演示；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Animation",
+      "Interactive"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "KehanLiu/anim-slides",
+    "url": "https://github.com/KehanLiu/anim-slides",
+    "repo": "KehanLiu/anim-slides",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/SVG/PDF",
+    "description": "Coding-agent skill that turns static HTML slides or documents into interactive animated standalone SVG figures and HTML presentations; licensed under MIT.",
+    "descriptionZh": "面向 coding agent 的动画 skill，把静态 HTML 幻灯片或文档做成可交互的独立 SVG 图示和 HTML 演示；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Animation",
+      "QA"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "LearnPrompt/carl-3d-ppt",
+    "url": "https://github.com/LearnPrompt/carl-3d-ppt",
+    "repo": "LearnPrompt/carl-3d-ppt",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Agent skill for Claude Code, Codex, and Cursor that builds a 100% offline single-file 3D HTML deck with Three.js and an optional Blender asset workflow; licensed under MIT.",
+    "descriptionZh": "面向 Claude Code、Codex 和 Cursor 的 agent skill，用 Three.js 和可选 Blender 资产流程生成 100% 离线的单文件 3D HTML 交互演示；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Animation",
+      "Interactive"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "arifszn/slide-wright",
+    "url": "https://github.com/arifszn/slide-wright",
+    "repo": "arifszn/slide-wright",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/PPTX/PDF",
+    "description": "Claude Code, Codex, and Cursor presentation skill that compares visual directions first, then builds a single-file HTML deck with PowerPoint and PDF export; licensed under MIT.",
+    "descriptionZh": "面向 Claude Code、Codex 和 Cursor 的演示 skill，先比较多个视觉方向，再生成单文件 HTML deck，并支持导出 PowerPoint 和 PDF；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Reveal.js",
+      "Conversion",
+      "PDF"
     ],
     "editable": "Partially editable",
     "skill": "Skill"
