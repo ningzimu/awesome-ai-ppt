@@ -2446,5 +2446,24 @@
     ],
     "editable": "Unknown",
     "skill": "No"
+  },
+  {
+    "name": "zsyggg/paper-craft-skills",
+    "url": "https://github.com/zsyggg/paper-craft-skills",
+    "repo": "zsyggg/paper-craft-skills",
+    "category": "Image-First Presentation Workflows",
+    "categoryZh": "图片生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX/PDF",
+    "description": "Academic paper skills for Codex and Claude Code: paper-deck plans a deck brief and slide outline from a paper or arXiv link, generates styled 16:9 slide images, and exports PPTX/PDF; also includes paper figures and HTML deep-dive articles. No license file.",
+    "descriptionZh": "面向 Codex 和 Claude Code 的学术论文 skill：paper-deck 从论文或 arXiv 链接规划 deck brief 与逐页大纲，生成带期刊等风格的 16:9 幻灯片图片并导出 PPTX/PDF；另含论文方法图与 HTML 深度解读。仓库未声明许可证。",
+    "tags": [
+      "Image-first",
+      "Image-based",
+      "Academic",
+      "PDF"
+    ],
+    "editable": "Image-based",
+    "skill": "Skill"
   }
 ]

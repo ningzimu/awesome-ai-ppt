@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-20T21:35:41Z",
   "source": "github-api",
-  "repoCount": 133,
+  "repoCount": 134,
   "stars": {
     "123zhaozheng/SlideForge": 100,
     "1weiho/open-slide": 10408,
@@ -135,7 +135,8 @@
     "zarazhangrui/frontend-slides": 34822,
     "zengwenliang416/ppt-agent": 831,
     "zhouwei713/luobo-ppt": 565,
-    "zouchenzhen/thesis-defense-pptx-skill": 293
+    "zouchenzhen/thesis-defense-pptx-skill": 293,
+    "zsyggg/paper-craft-skills": 1875
   },
   "missing": [],
   "failures": {}

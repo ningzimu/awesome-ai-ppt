@@ -122,6 +122,7 @@ Workflows centered on image models or whole-slide images, then packaging those s
 | [stevenjinlong/awesome-ppt-skills](https://github.com/stevenjinlong/awesome-ppt-skills) | Codex skills for image-first PPT generation with gpt-image-2 and editable reconstruction handoff. | Image-first, Image-based | Partially editable | Skill | 76 |
 | [snowmanzhuang/yixueAIganhuo-PPT](https://github.com/snowmanzhuang/yixueAIganhuo-PPT) | Medical academic PPT workflow based on gpt-image-2 and PaddleOCR for generating slide decks from papers, PDFs, figures, screenshots, and prepared materials, then rebuilding editable PPTX files. | Image-first, Image-based, Academic, Conversion, PDF | Partially editable | Skill | 203 |
 | [nexu-io/codex-slides](https://github.com/nexu-io/codex-slides) | Image-native Codex slide studio with persistent projects, research, parallel rendering, editing, and export; bundled community previews retain upstream attribution terms. | Image-first, Image-based, App, Codex, MCP | Image-based | MCP | 1,021 |
+| [zsyggg/paper-craft-skills](https://github.com/zsyggg/paper-craft-skills) | Academic paper skills for Codex and Claude Code: paper-deck plans a deck brief and slide outline from a paper or arXiv link, generates styled 16:9 slide images, and exports PPTX/PDF; also includes paper figures and HTML deep-dive articles. No license file. | Image-first, Image-based, Academic, PDF | Image-based | Skill | 1,875 |
 
 ## PPTX-Native Generation Workflows
 

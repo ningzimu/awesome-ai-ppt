@@ -122,6 +122,7 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [stevenjinlong/awesome-ppt-skills](https://github.com/stevenjinlong/awesome-ppt-skills) | Codex PPT skills，使用 gpt-image-2 生成图片式 PPT，并支持可编辑化交接。 | Image-first, 图片式 | 部分可编辑 | Skill | 76 |
 | [snowmanzhuang/yixueAIganhuo-PPT](https://github.com/snowmanzhuang/yixueAIganhuo-PPT) | 基于 gpt-image-2 和 PaddleOCR 的医学学术 PPT 工作流，可从论文、PDF、图表、截图和整理材料生成幻灯片，并重建为可编辑 PPTX。 | Image-first, 图片式, Academic, 转换, PDF | 部分可编辑 | Skill | 203 |
 | [nexu-io/codex-slides](https://github.com/nexu-io/codex-slides) | 图片原生的 Codex 幻灯片工作室，支持持久项目、研究、并行渲染、编辑和导出；内置社区预览仍受上游署名条款约束。 | Image-first, 图片式, 应用, Codex, MCP | 图片式 | MCP | 1,021 |
+| [zsyggg/paper-craft-skills](https://github.com/zsyggg/paper-craft-skills) | 面向 Codex 和 Claude Code 的学术论文 skill：paper-deck 从论文或 arXiv 链接规划 deck brief 与逐页大纲，生成带期刊等风格的 16:9 幻灯片图片并导出 PPTX/PDF；另含论文方法图与 HTML 深度解读。仓库未声明许可证。 | Image-first, 图片式, Academic, PDF | 图片式 | Skill | 1,875 |
 
 ## PPTX 库生成式 PPT 方案
 
