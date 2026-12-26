@@ -83,7 +83,10 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [romanticamaj/cinematic-deck](https://github.com/romanticamaj/cinematic-deck) | Claude Code 与 Codex 的 skill 和引擎，把大纲做成带 Three.js 实时 3D 场景的单文件离线 HTML 演示；采用 MIT。 | HTML-first, Animation, Interactive | 源码可编辑 | Skill | 124 |
 | [KehanLiu/anim-slides](https://github.com/KehanLiu/anim-slides) | 面向 coding agent 的动画 skill，把静态 HTML 幻灯片或文档做成可交互的独立 SVG 图示和 HTML 演示；采用 MIT。 | HTML-first, Animation, QA | 源码可编辑 | Skill | 105 |
 | [LearnPrompt/carl-3d-ppt](https://github.com/LearnPrompt/carl-3d-ppt) | 面向 Claude Code、Codex 和 Cursor 的 agent skill，用 Three.js 和可选 Blender 资产流程生成 100% 离线的单文件 3D HTML 交互演示；采用 MIT。 | HTML-first, Animation, Interactive | 源码可编辑 | Skill | 110 |
+| [AIPMAndy/LivePPT](https://github.com/AIPMAndy/LivePPT) | 把 Markdown 或 README 做成可翻页、可分享的单文件 HTML 演示的 Claude Code skill，支持主题切换和键盘控制；采用 MIT。 | HTML-first, Markdown, 模板 | 源码可编辑 | Skill | 83 |
+| [eduardo-de-bastiani/slideshow-skill](https://github.com/eduardo-de-bastiani/slideshow-skill) | 用于生成和修改自包含离线 HTML 幻灯片的 agent skill，支持翻页笔导航和定点修改；采用 MIT。 | HTML-first, Animation | 源码可编辑 | Skill | 76 |
 | [arifszn/slide-wright](https://github.com/arifszn/slide-wright) | 面向 Claude Code、Codex 和 Cursor 的演示 skill，先比较多个视觉方向，再生成单文件 HTML deck，并支持导出 PowerPoint 和 PDF；采用 MIT。 | HTML-first, Reveal.js, 转换, PDF | 部分可编辑 | Skill | 75 |
+| [ZhouXing-AI/zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill) | 提供六套中英文主题的 agent skill，生成可编辑、可离线播放的 HTML 演示并支持下载 PDF；其中 Indigo Fabric 主题还可导出 PPTX；采用 MIT。 | HTML-first, 模板, PDF, Bilingual | 源码可编辑 | Skill | 67 |
 | [codesstar/next-slide](https://github.com/codesstar/next-slide) | 面向 Claude Code、Hermes Agent 和 OpenClaw 的 HTML 演示生成 skill，提供多风格、双语和 PPT 内容转换能力。 | HTML-first, 转换, Bilingual | 源码可编辑 | Skill | 57 |
 | [marp-team/marp-cli](https://github.com/marp-team/marp-cli) | Marp 命令行工具，可将 Markdown 幻灯片转换为 HTML、PDF、图片和 PowerPoint 文件。 | HTML-first, Markdown, 转换 | 部分可编辑 | 否 | 3,979 |
 | [archlizheng/frontend-slides-editable](https://github.com/archlizheng/frontend-slides-editable) | 面向 Codex 和 Claude Code 的可编辑 HTML 演示 skill，支持拖拽缩放、页面排序、本地保存/导出和 PPTX 转网页。 | HTML-first, Editor, 转换, Skill | 源码可编辑 | Skill | 589 |
@@ -99,6 +102,7 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [daniel-style/magic-slide](https://github.com/daniel-style/magic-slide) | 用于生成自包含 HTML 演示的 agent skill，支持 Magic Move 转场、演讲备注、模块化源文件及可选研究与图片生成。 | HTML-first, Animation, Speaker notes, Research | 源码可编辑 | Skill | 170 |
 | [sandeco/mira-animator](https://github.com/sandeco/mira-animator) | 用于生成动画 HTML deck 和演示视频的多 agent 工作流；PolyForm Noncommercial 允许内容变现，但禁止转售 Mira 或将其嵌入商业软件。 | HTML-first, Animation, 视频, Noncommercial | 源码可编辑 | Skill | 264 |
 | [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) | 网页幻灯片编辑器，支持模板式 AIPPT、面向 AI 的数据 schema、丰富画布编辑及 PPTX 导入导出；采用 AGPL-3.0，并可另行取得商业许可。 | HTML-first, 应用, Editor, 转换, PPTX-native | 可编辑 | 否 | 9,564 |
+| [TurkiHassan/nevermind-slides](https://github.com/TurkiHassan/nevermind-slides) | 把论文和复杂主题做成阿拉伯语叙事 1920x1080 HTML 演示的 agent skill，支持 Morph 动画、镜头推近和内置阿拉伯字体；LICENSE 文件为 MIT 并附第三方声明，GitHub 显示为 NOASSERTION。 | HTML-first, Animation, Academic, QA | 源码可编辑 | Skill | 57 |
 
 ## 图片生成式 PPT 方案
 
@@ -123,6 +127,7 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [snowmanzhuang/yixueAIganhuo-PPT](https://github.com/snowmanzhuang/yixueAIganhuo-PPT) | 基于 gpt-image-2 和 PaddleOCR 的医学学术 PPT 工作流，可从论文、PDF、图表、截图和整理材料生成幻灯片，并重建为可编辑 PPTX。 | Image-first, 图片式, Academic, 转换, PDF | 部分可编辑 | Skill | 203 |
 | [nexu-io/codex-slides](https://github.com/nexu-io/codex-slides) | 图片原生的 Codex 幻灯片工作室，支持持久项目、研究、并行渲染、编辑和导出；内置社区预览仍受上游署名条款约束。 | Image-first, 图片式, 应用, Codex, MCP | 图片式 | MCP | 1,023 |
 | [zsyggg/paper-craft-skills](https://github.com/zsyggg/paper-craft-skills) | 面向 Codex 和 Claude Code 的学术论文 skill：paper-deck 从论文或 arXiv 链接规划 deck brief 与逐页大纲，生成带期刊等风格的 16:9 幻灯片图片并导出 PPTX/PDF；另含论文方法图与 HTML 深度解读。仓库未声明许可证。 | Image-first, 图片式, Academic, PDF | 图片式 | Skill | 1,914 |
+| [qybaihe/codex-ppt](https://github.com/qybaihe/codex-ppt) | 与 ningzimu/codex-ppt-skill 不同仓库的 Codex skill，默认生成 16:9 整页幻灯片图片并合成 PDF，也可按需重建为多层可编辑 PPTX；采用 MIT。 | Image-first, 图片式, PDF, 转换, QA | 部分可编辑 | Skill | 61 |
 
 ## PPTX 库生成式 PPT 方案
 
@@ -143,6 +148,7 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [HuiMi24/chatppt](https://github.com/HuiMi24/chatppt) | 由 ChatGPT/Ollama 驱动的 PPT/slide 生成工具，支持中英文输出。 | PPTX-native, 应用, 后端 | 可编辑 | 否 | 306 |
 | [acnlie/open-kimi-ppt-skill](https://github.com/acnlie/open-kimi-ppt-skill) | 非官方 Kimi Slides skill，编写可编辑 PPTD，并通过本地浏览器编辑器导出原生 PPTX；仓库限定用于学习与研究。 | PPTX-native, Editor | 可编辑 | Skill | 284 |
 | [hustcer/pptx-nova](https://github.com/hustcer/pptx-nova) | 通过 xdoc 运行时创建、编辑、翻新、翻译和检查原生可编辑 PPTX 的 agent skill。 | PPTX-native, 自动化, QA | 可编辑 | Skill | 382 |
+| [Rimagination/easyslides](https://github.com/Rimagination/easyslides) | 把论文 PDF 做成可编辑 PowerPoint 的学术 skill，保留原图和出处；默认路线写出原生 DrawingML 对象，也可先出整页图再重建；采用 MIT。 | PPTX-native, Academic, 模板, QA | 部分可编辑 | Skill | 265 |
 | [CyberTimon/Powerpointer](https://github.com/CyberTimon/Powerpointer) | 基于 GPT、Python 和 python-pptx 的 PowerPoint 生成器。 | PPTX-native, 应用, 后端 | 可编辑 | 否 | 182 |
 | [likaku/Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) | 面向 AI agents 的咨询风 PowerPoint 设计系统，提供大量布局模式并基于 python-pptx 输出。 | PPTX-native, 模板, 自动化 | 可编辑 | Skill | 382 |
 | [dminghao12-dotcom/bluewhite-ppt-skills](https://github.com/dminghao12-dotcom/bluewhite-ppt-skills) | 四套蓝白风格 skill，分别用于组会文献精读、学术答辩、创新项目答辩和工作汇报。PptxGenJS、python-pptx 和 Office XML 生成原生可编辑 PPTX；采用 MIT。 | PPTX-native, 模板 | 可编辑 | Skill | 294 |
@@ -150,6 +156,8 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [siril9/presentation-skill](https://github.com/siril9/presentation-skill) | 面向 coding agent 的 PPT skill 和 Codex plugin，把 outline.json 用 PptxGenJS 建成原生可编辑 PowerPoint，并执行版式与视觉自检；采用 MIT。 | PPTX-native, 模板, QA | 可编辑 | Skill | 120 |
 | [li-2132/zhuzhu-ppt-skill](https://github.com/li-2132/zhuzhu-ppt-skill) | 面向 Claude Code 和 Codex 的学术组会 skill，用 python-pptx 生成白底原生 PowerPoint，支持演讲备注、论文裁图和预览检查；采用 MIT。 | PPTX-native, Academic, QA | 部分可编辑 | Skill | 137 |
 | [123zhaozheng/SlideForge](https://github.com/123zhaozheng/SlideForge) | Agent skill：用图像模型分批生成图标和插图，切成透明素材后，与原生 OOXML 矢量形状和文字组合成可编辑 PPTX；采用 MIT。 | PPTX-native, 图片式 | 部分可编辑 | Skill | 100 |
+| [hemu996/smart-ppt-designer](https://github.com/hemu996/smart-ppt-designer) | 按材料检索视觉风格、用 PptxGenJS 生成原生可编辑 PPTX，并执行排版检测和自评分的 agent skill；采用 MIT。 | PPTX-native, 模板, QA | 部分可编辑 | Skill | 81 |
+| [AIPMAndy/PPTskill](https://github.com/AIPMAndy/PPTskill) | 基于 ppt-master 的 skill，把 PDF、DOCX、网页或 Markdown 做成 SVG 页面，并导出带 DrawingML 形状和文字的原生可编辑 PPTX；采用 MIT。 | PPTX-native, 模板, 转换 | 可编辑 | Skill | 65 |
 | [tristan-mcinnis/pptx-from-layouts-skill](https://github.com/tristan-mcinnis/pptx-from-layouts-skill) | 使用模板 slide master layouts 从 Markdown 生成 PowerPoint deck 的 Claude Code skill。 | PPTX-native, 模板, 自动化 | 可编辑 | Skill | 45 |
 | [PHY041/claude-skill-academic-ppt](https://github.com/PHY041/claude-skill-academic-ppt) | 从 LaTeX 或 PDF 生成学术答辩 PPT 的 Claude Code skill，支持图表、备注和 Q&A 预测。 | PPTX-native, PDF, 模板 | 部分可编辑 | Skill | 32 |
 | [icip-cas/PPTAgent](https://github.com/icip-cas/PPTAgent) | 用于反思式 PowerPoint 生成的 agentic framework，支持 PPTX 导出、离线模式、WebUI、CLI 和 MCP。 | PPTX-native, Agent, MCP, Research | 可编辑 | MCP | 5,346 |
@@ -181,6 +189,7 @@ npx -y skills@latest add ningzimu/awesome-ai-ppt \
 | [xiao24bei/xiaobei-skill-image-to-vba](https://github.com/xiao24bei/xiaobei-skill-image-to-vba) | 将学术图像和幻灯片截图重建为可编辑 Office shapes 与 VBA 代码的 agent skill。 | 转换, 图片式, VBA, PowerPoint, 自动化 | 可编辑 | Skill | 676 |
 | [frederick-kk/ppt-rebuilder-king](https://github.com/frederick-kk/ppt-rebuilder-king) | 以 ChatGPT 项目包分发，把单页截图重建为可编辑 PPTX：正文和基础图形使用原生对象，复杂艺术字和图标裁成图片；第一方代码采用 MIT。 | 转换, 图片式 | 部分可编辑 | 否 | 151 |
 | [SlideSpeak/slidespeak-backend](https://github.com/SlideSpeak/slidespeak-backend) | SlideSpeak 后端，支持 AI 总结、问答和 PowerPoint 创建流程。 | 后端, 自动化, 转换, PPTX-native, PDF | 未确认 | 否 | 95 |
+| [CodingFeng101/slide-alchemy](https://github.com/CodingFeng101/slide-alchemy) | 把图片式 PPTX、幻灯片截图和扫描页重建为可编辑 PowerPoint 的 Codex 与 Claude Code skill，输出原生文字、形状，以及重绘或裁切的图片；采用 MIT。 | 转换, 图片式, PPTX-native, OCR | 部分可编辑 | Skill | 79 |
 | [trsdn/mcp-server-ppt](https://github.com/trsdn/mcp-server-ppt) | 通过 Windows PowerPoint COM API 自动化创建、编辑和导出 PowerPoint 的 MCP server 与 CLI。 | MCP, 自动化, PowerPoint, COM | 可编辑 | MCP | 44 |
 | [ningzimu/image-to-editable-ppt-skill](https://github.com/ningzimu/image-to-editable-ppt-skill) | 把幻灯片图片、PDF 和图片版 PPTX 转换为可编辑 PowerPoint deck 的 Codex skill。 | 转换, 图片式, PDF | 可编辑 | Skill | 3,782 |
 | [PHPOffice/PHPPresentation](https://github.com/PHPOffice/PHPPresentation) | 用于创建和写入 PowerPoint 与 OpenDocument 演示文件的 LGPL-3.0 PHP 库。 | 库, PPTX-native, 自动化 | 可编辑 | 否 | 1,367 |

@@ -930,6 +930,25 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "Rimagination/easyslides",
+    "url": "https://github.com/Rimagination/easyslides",
+    "repo": "Rimagination/easyslides",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Academic skill that turns a paper PDF into an editable PowerPoint deck while keeping original figures and citations; the default route writes native DrawingML objects, with an optional whole-slide image rebuild; licensed under MIT.",
+    "descriptionZh": "把论文 PDF 做成可编辑 PowerPoint 的学术 skill，保留原图和出处；默认路线写出原生 DrawingML 对象，也可先出整页图再重建；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Academic",
+      "Template",
+      "QA"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
     "name": "CyberTimon/Powerpointer",
     "url": "https://github.com/CyberTimon/Powerpointer",
     "repo": "CyberTimon/Powerpointer",
@@ -1331,6 +1350,42 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "hemu996/smart-ppt-designer",
+    "url": "https://github.com/hemu996/smart-ppt-designer",
+    "repo": "hemu996/smart-ppt-designer",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Agent skill that retrieves visual styles from source material and builds native editable PPTX with PptxGenJS, then runs layout checks and a self-score; licensed under MIT.",
+    "descriptionZh": "按材料检索视觉风格、用 PptxGenJS 生成原生可编辑 PPTX，并执行排版检测和自评分的 agent skill；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Template",
+      "QA"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "AIPMAndy/PPTskill",
+    "url": "https://github.com/AIPMAndy/PPTskill",
+    "repo": "AIPMAndy/PPTskill",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Skill based on ppt-master that converts PDF, DOCX, URLs, or Markdown into SVG pages and exports native editable PPTX with DrawingML shapes and text; licensed under MIT.",
+    "descriptionZh": "基于 ppt-master 的 skill，把 PDF、DOCX、网页或 Markdown 做成 SVG 页面，并导出带 DrawingML 形状和文字的原生可编辑 PPTX；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Template",
+      "Conversion"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
+  },
+  {
     "name": "tristan-mcinnis/pptx-from-layouts-skill",
     "url": "https://github.com/tristan-mcinnis/pptx-from-layouts-skill",
     "repo": "tristan-mcinnis/pptx-from-layouts-skill",
@@ -1361,6 +1416,25 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "tags": [
       "Image-first",
       "Image-based"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "CodingFeng101/slide-alchemy",
+    "url": "https://github.com/CodingFeng101/slide-alchemy",
+    "repo": "CodingFeng101/slide-alchemy",
+    "category": "PPTX Libraries and Automation Infrastructure",
+    "categoryZh": "PPTX 库与自动化基础设施",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Codex and Claude Code skill that rebuilds image-based PPTX files, screenshots, and scanned slides as editable PowerPoint with native text, shapes, and regenerated or cropped images; licensed under MIT.",
+    "descriptionZh": "把图片式 PPTX、幻灯片截图和扫描页重建为可编辑 PowerPoint 的 Codex 与 Claude Code skill，输出原生文字、形状，以及重绘或裁切的图片；采用 MIT。",
+    "tags": [
+      "Conversion",
+      "Image-based",
+      "PPTX-native",
+      "OCR"
     ],
     "editable": "Partially editable",
     "skill": "Skill"
@@ -1457,6 +1531,41 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "AIPMAndy/LivePPT",
+    "url": "https://github.com/AIPMAndy/LivePPT",
+    "repo": "AIPMAndy/LivePPT",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Claude Code skill that turns Markdown or a README into a shareable single-file HTML presentation with paging, themes, and keyboard controls; licensed under MIT.",
+    "descriptionZh": "把 Markdown 或 README 做成可翻页、可分享的单文件 HTML 演示的 Claude Code skill，支持主题切换和键盘控制；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Markdown",
+      "Template"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "eduardo-de-bastiani/slideshow-skill",
+    "url": "https://github.com/eduardo-de-bastiani/slideshow-skill",
+    "repo": "eduardo-de-bastiani/slideshow-skill",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Agent skill for building and revising self-contained offline HTML slide decks with clicker navigation and targeted edits; licensed under MIT.",
+    "descriptionZh": "用于生成和修改自包含离线 HTML 幻灯片的 agent skill，支持翻页笔导航和定点修改；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Animation"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
     "name": "arifszn/slide-wright",
     "url": "https://github.com/arifszn/slide-wright",
     "repo": "arifszn/slide-wright",
@@ -1473,6 +1582,25 @@ window.AWESOME_AI_PPT_PROJECTS = [
       "PDF"
     ],
     "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "ZhouXing-AI/zhouxing-ppt-skill",
+    "url": "https://github.com/ZhouXing-AI/zhouxing-ppt-skill",
+    "repo": "ZhouXing-AI/zhouxing-ppt-skill",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/PDF/PPTX",
+    "description": "Agent skill with six Chinese and English themes that builds editable offline HTML presentations and PDF downloads; the Indigo Fabric theme can also export PPTX; licensed under MIT.",
+    "descriptionZh": "提供六套中英文主题的 agent skill，生成可编辑、可离线播放的 HTML 演示并支持下载 PDF；其中 Indigo Fabric 主题还可导出 PPTX；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Template",
+      "PDF",
+      "Bilingual"
+    ],
+    "editable": "Source editable",
     "skill": "Skill"
   },
   {
@@ -2290,6 +2418,25 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "No"
   },
   {
+    "name": "TurkiHassan/nevermind-slides",
+    "url": "https://github.com/TurkiHassan/nevermind-slides",
+    "repo": "TurkiHassan/nevermind-slides",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Agent skill that turns papers and complex topics into Arabic narrative 1920x1080 HTML presentations with morph motion, camera zoom, and bundled Arabic fonts; the LICENSE file is MIT plus third-party notices, and GitHub reports NOASSERTION.",
+    "descriptionZh": "把论文和复杂主题做成阿拉伯语叙事 1920x1080 HTML 演示的 agent skill，支持 Morph 动画、镜头推近和内置阿拉伯字体；LICENSE 文件为 MIT 并附第三方声明，GitHub 显示为 NOASSERTION。",
+    "tags": [
+      "HTML-first",
+      "Animation",
+      "Academic",
+      "QA"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
     "name": "nexu-io/codex-slides",
     "url": "https://github.com/nexu-io/codex-slides",
     "repo": "nexu-io/codex-slides",
@@ -2464,6 +2611,26 @@ window.AWESOME_AI_PPT_PROJECTS = [
       "PDF"
     ],
     "editable": "Image-based",
+    "skill": "Skill"
+  },
+  {
+    "name": "qybaihe/codex-ppt",
+    "url": "https://github.com/qybaihe/codex-ppt",
+    "repo": "qybaihe/codex-ppt",
+    "category": "Image-First Presentation Workflows",
+    "categoryZh": "图片生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PDF/PPTX",
+    "description": "Codex skill, separate from ningzimu/codex-ppt-skill, that generates 16:9 whole-slide images by default and compiles a PDF, with an optional multi-layer editable PPTX rebuild; licensed under MIT.",
+    "descriptionZh": "与 ningzimu/codex-ppt-skill 不同仓库的 Codex skill，默认生成 16:9 整页幻灯片图片并合成 PDF，也可按需重建为多层可编辑 PPTX；采用 MIT。",
+    "tags": [
+      "Image-first",
+      "Image-based",
+      "PDF",
+      "Conversion",
+      "QA"
+    ],
+    "editable": "Partially editable",
     "skill": "Skill"
   }
 ];
