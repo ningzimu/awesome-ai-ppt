@@ -1040,6 +1040,23 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "cclank/lanshu-html-ppt-templates",
+    "url": "https://github.com/cclank/lanshu-html-ppt-templates",
+    "repo": "cclank/lanshu-html-ppt-templates",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Agent skill and 30 self-contained HTML presentation templates for business, academic, and interactive decks; new skill code is MIT, supplied original templates are not relicensed, and GitHub reports NOASSERTION.",
+    "descriptionZh": "用于商务、学术和交互演示的 agent skill，附 30 套单文件 HTML 模板；新增 skill 代码采用 MIT，原始模板未重新授权，GitHub 显示为 NOASSERTION。",
+    "tags": [
+      "HTML-first",
+      "Template"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
     "name": "mujingquan835/Dawang-ppt",
     "url": "https://github.com/mujingquan835/Dawang-ppt",
     "repo": "mujingquan835/Dawang-ppt",
@@ -1350,6 +1367,25 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "ACTAshui/sjtu-ppt-template-skill",
+    "url": "https://github.com/ACTAshui/sjtu-ppt-template-skill",
+    "repo": "ACTAshui/sjtu-ppt-template-skill",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Codex skill for editable Shanghai Jiao Tong University style PowerPoint decks with native text, charts, and diagrams. No license file.",
+    "descriptionZh": "生成上海交通大学风格可编辑 PowerPoint 的 Codex skill，正文、图表和示意图尽量保持为原生对象。仓库未声明许可证。",
+    "tags": [
+      "PPTX-native",
+      "Academic",
+      "Template",
+      "QA"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
     "name": "hemu996/smart-ppt-designer",
     "url": "https://github.com/hemu996/smart-ppt-designer",
     "repo": "hemu996/smart-ppt-designer",
@@ -1365,6 +1401,24 @@ window.AWESOME_AI_PPT_PROJECTS = [
       "QA"
     ],
     "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "appautomaton/presentation",
+    "url": "https://github.com/appautomaton/presentation",
+    "repo": "appautomaton/presentation",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill Bundle",
+    "output": "PPTX/PDF",
+    "description": "Skill bundle for Claude Code and Codex that builds editable consulting-style PowerPoint decks with PptxGenJS, plus a separate HTML-to-PDF deck skill; licensed under MIT.",
+    "descriptionZh": "面向 Claude Code 和 Codex 的 skill 组合，用 PptxGenJS 生成可编辑咨询风格 PowerPoint，另有把 HTML 做成 PDF 的 deck skill；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Template",
+      "PDF"
+    ],
+    "editable": "Editable",
     "skill": "Skill"
   },
   {
@@ -1440,6 +1494,24 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "jiang-zl/lotraAI-image2slide-skill",
+    "url": "https://github.com/jiang-zl/lotraAI-image2slide-skill",
+    "repo": "jiang-zl/lotraAI-image2slide-skill",
+    "category": "PPTX Libraries and Automation Infrastructure",
+    "categoryZh": "PPTX 库与自动化基础设施",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Codex skill that reconstructs scientific figures as layered editable PowerPoint slides with native text, shapes, connectors, and Office Math. No license file.",
+    "descriptionZh": "把科研图重建为分层可编辑 PowerPoint 的 Codex skill，文字、形状、连接线和 Office Math 使用原生对象。仓库未声明许可证。",
+    "tags": [
+      "Conversion",
+      "Image-based",
+      "Academic"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
     "name": "trsdn/mcp-server-ppt",
     "url": "https://github.com/trsdn/mcp-server-ppt",
     "repo": "trsdn/mcp-server-ppt",
@@ -1474,6 +1546,43 @@ window.AWESOME_AI_PPT_PROJECTS = [
       "Conversion"
     ],
     "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "pamelafox/presentation-skills",
+    "url": "https://github.com/pamelafox/presentation-skills",
+    "repo": "pamelafox/presentation-skills",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill Bundle",
+    "output": "HTML/PDF/Markdown",
+    "description": "Presentation skill collection for teachers and speakers that creates Reveal.js HTML decks and converts, reviews, outlines, and writes up existing slides; licensed under MIT.",
+    "descriptionZh": "面向教师和演讲者的演示 skill 集合，可创建 Reveal.js HTML 演示，并转换、审阅、提纲化和整理已有幻灯片；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Reveal.js",
+      "Conversion",
+      "QA"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "gongnyang/awesome-html-scrolline-deck",
+    "url": "https://github.com/gongnyang/awesome-html-scrolline-deck",
+    "repo": "gongnyang/awesome-html-scrolline-deck",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/MP4",
+    "description": "Claude Code skill and engine for scroll-driven HTML decks on one continuous GSAP timeline, with six concept packs and optional MP4 export; licensed under MIT.",
+    "descriptionZh": "用一条连续 GSAP 时间线制作滚动驱动 HTML 演示的 Claude Code skill 与引擎，含六种概念包，并可导出 MP4；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Animation",
+      "Video"
+    ],
+    "editable": "Source editable",
     "skill": "Skill"
   },
   {
@@ -1526,6 +1635,25 @@ window.AWESOME_AI_PPT_PROJECTS = [
       "HTML-first",
       "Animation",
       "Interactive"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "UniUni2000/slideblocks-skill",
+    "url": "https://github.com/UniUni2000/slideblocks-skill",
+    "repo": "UniUni2000/slideblocks-skill",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/PDF",
+    "description": "Agent skill that creates and improves Slidev presentations from mixed source materials and ships a self-contained offline HTML file; licensed under MIT.",
+    "descriptionZh": "根据多种源材料创建和改进 Slidev 演示，并交付可独立打开的离线 HTML 的 agent skill；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Markdown",
+      "PDF",
+      "QA"
     ],
     "editable": "Source editable",
     "skill": "Skill"
@@ -1604,6 +1732,24 @@ window.AWESOME_AI_PPT_PROJECTS = [
     "skill": "Skill"
   },
   {
+    "name": "kaisersong/slide-creator",
+    "url": "https://github.com/kaisersong/slide-creator",
+    "repo": "kaisersong/slide-creator",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/PPTX/PNG",
+    "description": "Claude Code and OpenClaw skill that plans a brief and generates zero-dependency HTML presentations, with optional PPTX or PNG export through a separate skill. No license file.",
+    "descriptionZh": "为 Claude Code 和 OpenClaw 规划 brief 并生成零依赖 HTML 演示的 skill，可通过单独的 skill 导出 PPTX 或 PNG。仓库未声明许可证。",
+    "tags": [
+      "HTML-first",
+      "Template",
+      "Conversion"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
     "name": "codesstar/next-slide",
     "url": "https://github.com/codesstar/next-slide",
     "repo": "codesstar/next-slide",
@@ -1674,6 +1820,97 @@ window.AWESOME_AI_PPT_PROJECTS = [
     ],
     "editable": "Editable",
     "skill": "MCP"
+  },
+  {
+    "name": "OMSociety/dsh-ppt-maker",
+    "url": "https://github.com/OMSociety/dsh-ppt-maker",
+    "repo": "OMSociety/dsh-ppt-maker",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Plugin",
+    "output": "PPTX/PDF",
+    "description": "DeepSeek Harness plugin and skill that creates, edits, checks, and exports editable PPTX from a PPTD project; the LICENSE file is MIT-NA, and GitHub reports NOASSERTION.",
+    "descriptionZh": "DeepSeek Harness 插件与 skill，从 PPTD 工程创建、改稿、质检并导出可编辑 PPTX；LICENSE 文件为 MIT-NA，GitHub 显示为 NOASSERTION。",
+    "tags": [
+      "PPTX-native",
+      "Plugin",
+      "QA",
+      "PDF"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "CoraEJones/research_ppt_skill",
+    "url": "https://github.com/CoraEJones/research_ppt_skill",
+    "repo": "CoraEJones/research_ppt_skill",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Skill for research group-meeting PowerPoint decks that keeps formulas, charts, and connectors as native editable objects. No license file.",
+    "descriptionZh": "制作科研组会 PowerPoint 的 skill，公式、图表和连接线保持为原生可编辑对象。仓库未声明许可证。",
+    "tags": [
+      "PPTX-native",
+      "Academic",
+      "QA"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "LameGz/MemoPPT",
+    "url": "https://github.com/LameGz/MemoPPT",
+    "repo": "LameGz/MemoPPT",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Hermes skill that authors HTML and SVG slides, then compiles them with python-pptx into native editable PPTX; licensed under MIT.",
+    "descriptionZh": "先编写 HTML 与 SVG 幻灯片，再用 python-pptx 编译为原生可编辑 PPTX 的 Hermes skill；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Template",
+      "QA"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "liustack/pptwise",
+    "url": "https://github.com/liustack/pptwise",
+    "repo": "liustack/pptwise",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX",
+    "description": "Agent skill and DeepSeek Harness plugin that renders native editable PPTX locally with PptxGenJS; chart bars are editable shapes rather than native chart objects; licensed under MIT.",
+    "descriptionZh": "在本地用 PptxGenJS 渲染原生可编辑 PPTX 的 agent skill 与 DeepSeek Harness 插件；图表柱是可编辑形状，不是原生图表对象；采用 MIT。",
+    "tags": [
+      "PPTX-native",
+      "Plugin",
+      "Template"
+    ],
+    "editable": "Partially editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "lalalalulu2/uni-slides",
+    "url": "https://github.com/lalalalulu2/uni-slides",
+    "repo": "lalalalulu2/uni-slides",
+    "category": "PPTX-Native Generation Workflows",
+    "categoryZh": "PPTX 库生成式 PPT 方案",
+    "type": "Skill",
+    "output": "PPTX/HTML/PDF",
+    "description": "Agent skill that fills real university or workplace templates and defaults to editable PPTX, with optional Marp HTML or LaTeX Beamer; the LICENSE file is MIT plus a trademark notice, and GitHub reports NOASSERTION.",
+    "descriptionZh": "把内容填入真实高校或职场模板的 agent skill，默认输出可编辑 PPTX，也可选 Marp HTML 或 LaTeX Beamer；LICENSE 文件为 MIT 并附商标声明，GitHub 显示为 NOASSERTION。",
+    "tags": [
+      "PPTX-native",
+      "Academic",
+      "Template"
+    ],
+    "editable": "Editable",
+    "skill": "Skill"
   },
   {
     "name": "PHY041/claude-skill-academic-ppt",
@@ -2432,6 +2669,78 @@ window.AWESOME_AI_PPT_PROJECTS = [
       "Animation",
       "Academic",
       "QA"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "SlideSpeak/slide-design-skill",
+    "url": "https://github.com/SlideSpeak/slide-design-skill",
+    "repo": "SlideSpeak/slide-design-skill",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Agent skill that derives a visual style from a brief and renders 1920x1080 HTML slides with charts, tables, and optional imagery; licensed under MIT.",
+    "descriptionZh": "根据 brief 推导视觉风格，并渲染带图表、表格和可选配图的 1920x1080 HTML 幻灯片的 agent skill；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Template"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "bisque-cloud/presenter",
+    "url": "https://github.com/bisque-cloud/presenter",
+    "repo": "bisque-cloud/presenter",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Agent skill that writes an HTML slide deck, narrates it locally, and publishes a shareable watch URL; licensed under MIT.",
+    "descriptionZh": "编写 HTML 幻灯片、在本地配音并发布可分享观看链接的 agent skill；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Video"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "TurkiHassan/tile-worlds-deck",
+    "url": "https://github.com/TurkiHassan/tile-worlds-deck",
+    "repo": "TurkiHassan/tile-worlds-deck",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML",
+    "description": "Agent skill that builds one offline interactive 3D HTML presentation from a deck.json file, in Arabic or English; licensed under MIT.",
+    "descriptionZh": "根据 deck.json 生成单个离线交互 3D HTML 演示的 agent skill，支持阿拉伯语和英语；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Interactive",
+      "Bilingual"
+    ],
+    "editable": "Source editable",
+    "skill": "Skill"
+  },
+  {
+    "name": "keanu77/htmlpptskill",
+    "url": "https://github.com/keanu77/htmlpptskill",
+    "repo": "keanu77/htmlpptskill",
+    "category": "HTML-First Presentation Workflows",
+    "categoryZh": "HTML 风格 PPT 方案",
+    "type": "Skill",
+    "output": "HTML/PPTX/PDF",
+    "description": "Agent skill for offline reveal.js HTML decks with screenshot QA, QR checks, live polling, and handout or native PPTX export; licensed under MIT.",
+    "descriptionZh": "制作可离线播放的 reveal.js HTML 演示的 agent skill，支持截图质检、QR 校验、现场投票，以及讲义或原生 PPTX 导出；采用 MIT。",
+    "tags": [
+      "HTML-first",
+      "Reveal.js",
+      "QA",
+      "PDF",
+      "Conversion"
     ],
     "editable": "Source editable",
     "skill": "Skill"
